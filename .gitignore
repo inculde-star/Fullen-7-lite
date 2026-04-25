@@ -28,3 +28,5 @@ yarn-error.log*
 
 # Claude local cache
 .claude/settings.local.json
+
+.vercel
