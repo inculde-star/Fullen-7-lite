@@ -234,9 +234,9 @@
       <figure class="group relative rounded-[2rem] overflow-hidden shadow-xl bg-gradient-to-br from-[#E8253F] via-[#C21B33] to-[#6d0f1e]">
         <div class="aspect-[4/5] flex items-center justify-center overflow-hidden">
           <img
-            src="https://eksewyadxgnshcgdttfg.supabase.co/storage/v1/object/public/pci/LINE_ALBUM__260425_1.jpg"
+            src="https://eksewyadxgnshcgdttfg.supabase.co/storage/v1/object/public/pci/LINE_ALBUM_38x57%20cm._260425_2.jpg"
             alt="เครื่องตีแป้ง Bake With Aun 7 ลิตร สีแดง Classic Red"
-            class="w-[200%] h-full object-cover object-left scale-110"
+            class="w-full h-full object-cover object-center"
             loading="lazy"
             decoding="async"
           />
@@ -252,9 +252,9 @@
       <figure class="group relative rounded-[2rem] overflow-hidden shadow-xl bg-gradient-to-br from-[#595962] via-[#36363d] to-[#1a1a20]">
         <div class="aspect-[4/5] flex items-center justify-center overflow-hidden">
           <img
-            src="https://eksewyadxgnshcgdttfg.supabase.co/storage/v1/object/public/pci/LINE_ALBUM__260425_1.jpg"
+            src="https://eksewyadxgnshcgdttfg.supabase.co/storage/v1/object/public/pci/LINE_ALBUM_38x57%20cm._260425_1.jpg"
             alt="เครื่องตีแป้ง Bake With Aun 7 ลิตร สีเทาเมทัลลิก Metallic Grey"
-            class="w-[200%] h-full object-cover object-right scale-110"
+            class="w-full h-full object-cover object-center"
             loading="lazy"
             decoding="async"
           />
@@ -476,53 +476,31 @@
     <div class="text-center mb-10">
       <div class="stamp border-white/70 text-white mb-4">จำกัด 200 เครื่อง/วัน</div>
       <h2 class="font-display font-extrabold text-3xl md:text-5xl">กรอกฟอร์มสั่งซื้อ</h2>
-      <p class="mt-3 text-white/75">เก็บเงินปลายทาง · ส่งฟรี · ไม่มีค่าธรรมเนียม</p>
+      <p class="mt-3 text-white/75">ส่งฟรี · ไม่มีค่าธรรมเนียม</p>
     </div>
 
-    <form class="bg-white text-[color:var(--ink)] rounded-[2rem] p-6 md:p-10 shadow-2xl" onsubmit="handleSubmit(event)" novalidate>
-      <div class="grid md:grid-cols-2 gap-4">
-        <div>
-          <label for="f-name" class="block text-sm font-semibold mb-1.5">ชื่อ-นามสกุล <span class="text-[color:var(--red)]">*</span></label>
-          <input id="f-name" name="name" required type="text" class="w-full rounded-xl border border-[color:var(--line)] px-4 py-3 bg-white" placeholder="เช่น สมหญิง ใจดี" autocomplete="name"/>
+    <div class="bg-white text-[color:var(--ink)] rounded-[2rem] p-6 md:p-10 shadow-2xl">
+      <fieldset>
+        <legend class="block text-sm font-semibold mb-3">เลือกสี <span class="text-[color:var(--red)]">*</span></legend>
+        <div class="grid grid-cols-2 gap-3">
+          <label class="swatch rounded-2xl p-4 border-2 border-[color:var(--line)] flex items-center gap-3 bg-white active">
+            <input type="radio" name="color" value="สีแดง" class="sr-only" checked />
+            <span aria-hidden="true" class="w-10 h-10 rounded-full bg-gradient-to-br from-[#E8253F] to-[#7a0f1f] shadow-inner flex-shrink-0"></span>
+            <span>
+              <span class="block font-bold">สีแดง</span>
+              <span class="block text-xs text-[color:var(--muted)]">Classic Red</span>
+            </span>
+          </label>
+          <label class="swatch rounded-2xl p-4 border-2 border-[color:var(--line)] flex items-center gap-3 bg-white">
+            <input type="radio" name="color" value="สีเทาเมทัลลิก" class="sr-only" />
+            <span aria-hidden="true" class="w-10 h-10 rounded-full bg-gradient-to-br from-[#595962] to-[#1a1a20] shadow-inner flex-shrink-0"></span>
+            <span>
+              <span class="block font-bold">สีเทาเมทัลลิก</span>
+              <span class="block text-xs text-[color:var(--muted)]">Metallic Grey</span>
+            </span>
+          </label>
         </div>
-        <div>
-          <label for="f-phone" class="block text-sm font-semibold mb-1.5">เบอร์โทรศัพท์ <span class="text-[color:var(--red)]">*</span></label>
-          <input id="f-phone" name="phone" required type="tel" inputmode="numeric" pattern="[0-9]{9,10}" class="w-full rounded-xl border border-[color:var(--line)] px-4 py-3 bg-white" placeholder="08x-xxx-xxxx" autocomplete="tel"/>
-        </div>
-        <div class="md:col-span-2">
-          <label for="f-addr" class="block text-sm font-semibold mb-1.5">ที่อยู่จัดส่ง <span class="text-[color:var(--red)]">*</span></label>
-          <textarea id="f-addr" name="address" required rows="3" class="w-full rounded-xl border border-[color:var(--line)] px-4 py-3 bg-white" placeholder="บ้านเลขที่ · ซอย · ถนน · ตำบล/แขวง · อำเภอ/เขต · จังหวัด · รหัสไปรษณีย์" autocomplete="street-address"></textarea>
-        </div>
-        <fieldset class="md:col-span-2">
-          <legend class="block text-sm font-semibold mb-2">เลือกสี <span class="text-[color:var(--red)]">*</span></legend>
-          <div class="grid grid-cols-2 gap-3">
-            <label class="swatch rounded-2xl p-4 border-2 border-[color:var(--line)] flex items-center gap-3 bg-white active">
-              <input type="radio" name="color" value="สีแดง" class="sr-only" checked />
-              <span aria-hidden="true" class="w-10 h-10 rounded-full bg-gradient-to-br from-[#E8253F] to-[#7a0f1f] shadow-inner flex-shrink-0"></span>
-              <span>
-                <span class="block font-bold">สีแดง</span>
-                <span class="block text-xs text-[color:var(--muted)]">Classic Red</span>
-              </span>
-            </label>
-            <label class="swatch rounded-2xl p-4 border-2 border-[color:var(--line)] flex items-center gap-3 bg-white">
-              <input type="radio" name="color" value="สีเทาเมทัลลิก" class="sr-only" />
-              <span aria-hidden="true" class="w-10 h-10 rounded-full bg-gradient-to-br from-[#595962] to-[#1a1a20] shadow-inner flex-shrink-0"></span>
-              <span>
-                <span class="block font-bold">สีเทาเมทัลลิก</span>
-                <span class="block text-xs text-[color:var(--muted)]">Metallic Grey</span>
-              </span>
-            </label>
-          </div>
-        </fieldset>
-        <div class="md:col-span-2">
-          <label for="f-qty" class="block text-sm font-semibold mb-1.5">จำนวน</label>
-          <select id="f-qty" name="qty" class="w-full rounded-xl border border-[color:var(--line)] px-4 py-3 bg-white">
-            <option>1 เครื่อง — 3,990.- (แถมคลาส + กระเป๋า)</option>
-            <option>2 เครื่อง — 7,780.- (ประหยัด 200.-)</option>
-            <option>3 เครื่อง — 11,500.- (ประหยัด 470.-)</option>
-          </select>
-        </div>
-      </div>
+      </fieldset>
 
       <div class="mt-6 rounded-2xl bg-gradient-to-r from-red-50 to-orange-50 p-5 border border-red-100">
         <ul class="check-list space-y-2 text-[15px] text-[color:var(--ink)]">
@@ -533,12 +511,12 @@
         </ul>
       </div>
 
-      <button type="submit" class="btn-cta pulse-ring w-full text-white font-bold text-lg px-8 py-5 rounded-2xl mt-6 inline-flex items-center justify-center gap-2">
-        <svg class="w-5 h-5"><use href="#i-check"/></svg>
-        ยืนยันสั่งซื้อ · ชำระปลายทาง 3,990.-
-      </button>
-      <p class="text-center text-xs text-[color:var(--muted)] mt-3">ทีมงานจะโทรยืนยันภายใน 24 ชั่วโมง</p>
-    </form>
+      <a href="https://lin.ee/WNBrVCZ" target="_blank" rel="noopener noreferrer" class="btn-cta pulse-ring w-full text-white font-bold text-lg px-8 py-5 rounded-2xl mt-6 inline-flex items-center justify-center gap-2">
+        <svg class="w-5 h-5"><use href="#i-cart"/></svg>
+        สั่งซื้อทันที
+      </a>
+      <p class="text-center text-xs text-[color:var(--muted)] mt-3">กดปุ่มเพื่อสั่งซื้อผ่าน Line · ทีมงานพร้อมช่วยเหลือทันที</p>
+    </div>
   </div>
 </section>
 
@@ -560,7 +538,7 @@
           <span>ส่งกี่วัน? เก็บปลายทางได้ไหม?</span>
           <svg class="chev w-5 h-5 text-[color:var(--muted)]"><use href="#i-chevron"/></svg>
         </summary>
-        <p class="mt-3 text-[color:var(--muted)] text-[15px] leading-relaxed">ส่งภายใน 1–3 วันทำการทั่วประเทศ เก็บเงินปลายทางได้ ไม่ต้องโอน ไม่มีค่าธรรมเนียมเพิ่ม</p>
+        <p class="mt-3 text-[color:var(--muted)] text-[15px] leading-relaxed">ส่งภายใน 1–3 วันทำการทั่วประเทศ เก็บเงินปลายทางไม่ได้ ต้องโอนก่อน ไม่มีค่าธรรมเนียมเพิ่ม</p>
       </details>
       <details class="card p-5">
         <summary class="flex justify-between items-center font-semibold">
@@ -595,10 +573,10 @@
     <p class="mt-4 text-white/90 text-lg">ลดเหลือ <b class="font-num">3,990.-</b> เฉพาะโปรซัมเมอร์ · ของแถมมูลค่า <b class="font-num">3,180.-</b> · ประกัน 1 ปี</p>
     <a href="#order" class="mt-8 inline-flex items-center gap-2 bg-white text-[color:var(--red)] font-extrabold text-lg px-10 py-5 rounded-2xl shadow-xl hover:bg-[#FFEFE0] transition-colors duration-200">
       <svg class="w-5 h-5"><use href="#i-cart"/></svg>
-      สั่งซื้อเลย เก็บเงินปลายทาง
+      สั่งซื้อเลย
     </a>
     <div class="mt-6 text-white/80 text-sm inline-flex items-center gap-2">
-      <svg class="w-4 h-4 text-orange-200"><use href="#i-fire"/></svg>
+      <svg class="w-6 h-6 text-orange-200 ml-2"><use href="#i-fire"/></svg>
       เหลืออีก <span id="stock" class="font-bold text-white font-num">47</span> เครื่องในราคานี้
     </div>
   </div>
